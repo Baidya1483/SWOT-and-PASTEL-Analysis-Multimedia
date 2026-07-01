@@ -1,0 +1,9 @@
+# Python bytecode and workspace environment exclusions
+__pycache__/
+*.pyc
+.env
+.venv
+env/
+venv/
+*.db
+exports/
